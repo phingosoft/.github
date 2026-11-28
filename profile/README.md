@@ -45,6 +45,14 @@ const phingosoft = {
   </tr>
 </table>
 
+## 🚀 Featured Project
+
+<p align="center">
+  <a href="https://game24.phingosoft.com">
+    <img src="https://raw.githubusercontent.com/phingosoft/.github/main/profile/assets/project-game24.svg" alt="24 Game — Brain Math Challenge. Play at game24.phingosoft.com" width="100%"/>
+  </a>
+</p>
+
 ## 📈 Monthly Activity
 
 <p align="center">
