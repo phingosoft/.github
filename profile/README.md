@@ -45,6 +45,12 @@ const phingosoft = {
   </tr>
 </table>
 
+## 📈 Monthly Activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/phingosoft/.github/main/profile/assets/activity.svg" alt="Commits per month across all phingosoft repositories" width="100%"/>
+</p>
+
 ## 🛠️ Toolbox
 
 <p align="center">
